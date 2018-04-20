@@ -8,6 +8,6 @@ Platz für Abschlussberichte (pdf's)...
 
 [Benjamin Herzog](files/ws1718/fs_bericht_benjamin_herzog_ws1718.pdf "benjamin herzog")
 
-[Carl Schwedes](files/ws1718/fs_bericht_carl_schwedes_ws1718 "carl schwedes")
+[Carl Schwedes](files/ws1718/fs_bericht_carl_schwedes_ws1718.pdf "carl schwedes")
 
-[Martin Tzschoppe](files/ws1718/fs_bericht_martin_tzschoppe_ws1718 "martin tzschoppe")
+[Martin Tzschoppe](files/ws1718/fs_bericht_martin_tzschoppe_ws1718.pdf "martin tzschoppe")
