@@ -1,4 +1,4 @@
-In diesem wiki ist eine detailierte Zusammenfassung zur Einrichtung, Installation und Benutzung der im Forschungsseminar WS1718 entwickelten Software, für den Bereich Heimautomatisierung, zugänglich.
+In diesem wiki ist eine detailierte Zusammenfassung zur Einrichtung, Installation und Benutzung der im Forschungsseminar WS1718 entwickelten Software, mit dem Schwerpunkt Heimautomatisierung, zugänglich.
 
 Für eine umfangreichere Erklärung des im Seminar erarbeiteten Wissens sind die Abschlussberichte nachfolgend aufgeführt. Hierin ist die gesamte Vorgehensweise, von Analyse der Problemstellung bishin zur Umsetzung und konfrontierten Fehlerquellen detailiert dokumentiert.
 
