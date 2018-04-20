@@ -1,1 +1,3 @@
 Welcome to the Sensornetzdemo wiki!
+
+Platz für Abschlussberichte (pdf's)...
